@@ -244,14 +244,14 @@
 以下是与本书相关或使用了本书材料的高校课程：
 
  - 香港大学，DATA8014，2026年秋季
-   - 讲座 1（追求智能的本质）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec01.pdf)、[视频](https://youtu.be/FzM74Alism0)
-   - 讲座 2（解析方法与线性模型）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec02.pdf)、[视频](https://youtu.be/iiBo0UCdLJ4)
-   - 讲座 3（学习线性与混合线性模型）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec03.pdf)、[视频](https://youtu.be/iJo2orkZwkk)
-   - 讲座 4（深度表示学习的优化基础）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec04.pdf)、[视频](https://youtu.be/kqikj_qDDvU)
-   - 讲座 5（通过去噪学习低维分布）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec05.pdf)、[视频](https://youtu.be/BYUgMA8d3n8)
-   - 讲座 6（通过有损压缩追求低维结构）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec06.pdf)、[视频](https://youtu.be/cFIaFIqyGIM)
-   - 讲座 7（通过最大化率缩减构建深度网络）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec07.pdf)、[视频](https://youtu.be/pI3cHrnybOE)
-   - 讲座 8（通过稀疏率缩减的白盒 Transformer 用于表示学习）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec08.pdf)、[视频](https://youtu.be/zx-gcCapvUk)
+   - 讲座 1（追求智能的本质）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec01.pdf)、[视频（YouTube）](https://youtu.be/FzM74Alism0)、[视频（B站）](https://www.bilibili.com/video/BV1bTtS6fEkG/)
+   - 讲座 2（解析方法与线性模型）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec02.pdf)、[视频（YouTube）](https://youtu.be/iiBo0UCdLJ4)、[视频（B站）](https://www.bilibili.com/video/BV1n1Y46AESq/)
+   - 讲座 3（学习线性与混合线性模型）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec03.pdf)、[视频（YouTube）](https://youtu.be/iJo2orkZwkk)、[视频（B站）](https://www.bilibili.com/video/BV1Nzec6NE74/)
+   - 讲座 4（深度表示学习的优化基础）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec04.pdf)、[视频（YouTube）](https://youtu.be/kqikj_qDDvU)、[视频（B站）](https://www.bilibili.com/video/BV1Eeh46XEwT/)
+   - 讲座 5（通过去噪学习低维分布）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec05.pdf)、[视频（YouTube）](https://youtu.be/BYUgMA8d3n8)、[视频（B站）](https://www.bilibili.com/video/BV1Mzaf6YEoK/)
+   - 讲座 6（通过有损压缩追求低维结构）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec06.pdf)、[视频（YouTube）](https://youtu.be/cFIaFIqyGIM)、[视频（B站）](https://www.bilibili.com/video/BV1zgH16UEPd/)
+   - 讲座 7（通过最大化率缩减构建深度网络）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec07.pdf)、[视频（YouTube）](https://youtu.be/pI3cHrnybOE)、[视频（B站）](https://www.bilibili.com/video/BV1aGp163EaZ/)
+   - 讲座 8（通过稀疏率缩减的白盒 Transformer 用于表示学习）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec08.pdf)、[视频（YouTube）](https://youtu.be/zx-gcCapvUk)、[视频（B站）](https://www.bilibili.com/video/BV14Qnm6iEbq/)
    - 讲座 9（基于闭环转录的一致性与自洽性表征）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec09.pdf)、[视频（YouTube）](https://youtu.be/VmuqCFAfaNA)、[视频（B站）](https://www.bilibili.com/video/BV1EBsZ6fEDk/)
    - 讲座 10（基于学习得到的低维分布进行推断）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec10.pdf)、[视频（YouTube）](https://youtu.be/EEqUJlHqZ-8)、[视频（B站）](https://www.bilibili.com/video/BV1gj446hEg5/)
    - 讲座 11（面向真实世界数据的深度表征学习）：[幻灯片](https://pub-8cdab817e1ea4a47805f543e0f3b71eb.r2.dev/hku_data8014fa26_slides/lec11.pdf)、[视频（YouTube）](https://youtu.be/q0f48icnlHU)、[视频（B站）](https://www.bilibili.com/video/BV1XGs56oEpQ/)
