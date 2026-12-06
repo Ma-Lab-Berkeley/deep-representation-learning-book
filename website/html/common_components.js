@@ -268,7 +268,7 @@ This book would have not been possible without the financial support for these r
 The following are university courses related to or using material from the book.
 
 - The University of Hong Kong, DATA8014, Fall 2026
-  - Lecture 1 (Pursuing the Nature of Intelligence): [slides](https://pub-d7136a9c108a4e4baf3201a23b597be2.r2.dev/lec01.pdf), [YouTube](https://youtu.be/FzM74Alism0), [Bilibili](https://www.bilibili.com/video/BV1bTtS6fEkG/)
+  - Lecture 1 (Pursuing the Nature of Intelligence): [slides](https://pub-d7136a9c108a4e4baf3201a23b597be2.r2.dev/lec01.pdf), [YouTube Part I](https://youtu.be/FzM74Alism0), [YouTube Part II](https://youtu.be/71iNNg1qAZw), [Bilibili Part I](https://www.bilibili.com/video/BV1bTtS6fEkG/), [Bilibili Part II](https://www.bilibili.com/video/BV1Tyaf6FEK2/)
   - Lecture 2 (Analytic Approach and Linear Models): [slides](https://pub-d7136a9c108a4e4baf3201a23b597be2.r2.dev/lec02.pdf), [YouTube](https://youtu.be/iiBo0UCdLJ4), [Bilibili](https://www.bilibili.com/video/BV1n1Y46AESq/)
   - Lecture 3 (Learning Linear and Mixed Linear Models): [slides](https://pub-d7136a9c108a4e4baf3201a23b597be2.r2.dev/lec03.pdf), [YouTube](https://youtu.be/iJo2orkZwkk), [Bilibili](https://www.bilibili.com/video/BV1Nzec6NE74/)
   - Lecture 4 (Optimization Foundations of Deep Representation Learning): [slides](https://pub-d7136a9c108a4e4baf3201a23b597be2.r2.dev/lec04.pdf), [YouTube](https://youtu.be/kqikj_qDDvU), [Bilibili](https://www.bilibili.com/video/BV1Eeh46XEwT/)
