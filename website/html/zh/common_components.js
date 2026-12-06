@@ -244,7 +244,7 @@
 以下是与本书相关或使用了本书材料的高校课程：
 
  - 香港大学，DATA8014，2026年秋季
-   - 讲座 1（追求智能的本质）：[幻灯片](https://pub-d7136a9c108a4e4baf3201a23b597be2.r2.dev/lec01.pdf)、[YouTube](https://youtu.be/FzM74Alism0)、[B站](https://www.bilibili.com/video/BV1bTtS6fEkG/)
+   - 讲座 1（追求智能的本质）：[幻灯片](https://pub-d7136a9c108a4e4baf3201a23b597be2.r2.dev/lec01.pdf)、[YouTube（一）](https://youtu.be/FzM74Alism0)、[YouTube（二）](https://youtu.be/71iNNg1qAZw)、[B站（一）](https://www.bilibili.com/video/BV1bTtS6fEkG/)、[B站（二）](https://www.bilibili.com/video/BV1Tyaf6FEK2/)
    - 讲座 2（解析方法与线性模型）：[幻灯片](https://pub-d7136a9c108a4e4baf3201a23b597be2.r2.dev/lec02.pdf)、[YouTube](https://youtu.be/iiBo0UCdLJ4)、[B站](https://www.bilibili.com/video/BV1n1Y46AESq/)
    - 讲座 3（学习线性与混合线性模型）：[幻灯片](https://pub-d7136a9c108a4e4baf3201a23b597be2.r2.dev/lec03.pdf)、[YouTube](https://youtu.be/iJo2orkZwkk)、[B站](https://www.bilibili.com/video/BV1Nzec6NE74/)
    - 讲座 4（深度表示学习的优化基础）：[幻灯片](https://pub-d7136a9c108a4e4baf3201a23b597be2.r2.dev/lec04.pdf)、[YouTube](https://youtu.be/kqikj_qDDvU)、[B站](https://www.bilibili.com/video/BV1Eeh46XEwT/)
